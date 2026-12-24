@@ -6,3 +6,7 @@ plan.txt
 plan_auth.txt
 services/auth_service/.venv
 .venv
+
+# Generated Python bytecode
+__pycache__/
+*.py[cod]
